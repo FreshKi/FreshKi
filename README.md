@@ -81,9 +81,24 @@ Gadget Sansar is an intelligent electronic device recommendation platform design
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres" alt="React, Node.js, Express.js, PostgreSQL" />
 
+
 ---
 
-### 02. Event Sphere
+### 02. SmartSikshya
+**Online Learning Platform**
+
+SmartSikshya is an online learning platform concept designed to connect students with educational courses and learning resources. It focuses on providing a structured learning experience through course enrollment, progress tracking, and user dashboards.
+
+**Key Features:**
+- Student and instructor accounts.
+- Course discovery and enrollment.
+- Online lesson management.
+- Learning progress tracking.
+- Payment integration and digital certificates.
+
+---
+
+### 03. Event Sphere
 **Online Event Ticket Booking and Management System**
 
 Event Sphere is a web-based event ticket booking platform that allows users to explore available events, book tickets, and manage their bookings. It integrates Khalti payment processing and QR-based ticket generation for a convenient booking experience.
@@ -98,20 +113,6 @@ Event Sphere is a web-based event ticket booking platform that allows users to e
 **Tech Stack:**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,apache" alt="HTML, CSS, JavaScript, PHP, MySQL, Apache" />
-
----
-
-### 03. SmartSikshya
-**Online Learning Platform**
-
-SmartSikshya is an online learning platform concept designed to connect students with educational courses and learning resources. It focuses on providing a structured learning experience through course enrollment, progress tracking, and user dashboards.
-
-**Key Features:**
-- Student and instructor accounts.
-- Course discovery and enrollment.
-- Online lesson management.
-- Learning progress tracking.
-- Payment integration and digital certificates.
 
 **Tech Stack:**
 
