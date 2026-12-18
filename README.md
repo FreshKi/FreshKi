@@ -5,7 +5,7 @@
 
 # 👋 Hey, I'm Sabin Dangol
 
-### Full-Stack Developer | MERN Stack Enthusiast
+### Software Developer | Focused on Innovation
 
 Building ideas into practical digital experiences.
 
