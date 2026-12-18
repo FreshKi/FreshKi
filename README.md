@@ -13,26 +13,18 @@ Building ideas into practical digital experiences.
 
 <br/>
 
-<a href="https://github.com/SabinDangol5">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/sabin-dangol-559a731b3/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
-
-I'm a **BCA student and aspiring Full-Stack Developer** passionate about developing modern, scalable, and user-friendly web applications.
-
-- 🎓 Pursuing Bachelor of Computer Applications (BCA).
-- 💻 Focused on Full-Stack Development and the MERN ecosystem.
-- 🚀 Exploring AI, recommendation systems, and intelligent applications.
-- 🛠️ Building real-world projects and improving software development skills.
-- 📚 Believe in continuous learning, consistency, and discipline.
+### 🚀 About Me  
+- 🎓 Computer Science student passionate about building impactful web applications  
+- 💡 Exploring **AI** and advancing my **MERN Stack** development skills  
+- 🧠 Focused on **Full-Stack Development** — from crafting clean UI to scalable backend systems  
+- 🔁 Believer in **Consistency, Discipline, and Continuous Learning**  
+- ⚙️ Currently working on MERN-based projects and improving coding patterns  
 
 ---
 
@@ -195,7 +187,6 @@ SmartSikshya is an online learning platform concept designed to connect students
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=SabinDangol5&label=PROFILE%20VIEWS&color=4169E1&style=flat" />
 
 </div>
 
