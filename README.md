@@ -18,7 +18,7 @@ Building ideas into practical digital experiences.
  
 ## 🧑‍💻 About Me
  
-- 🎓 Computer Science student passionate about building impactful software solutions
+- 🎓 Computer Science student passionate about building impactful web applications
 - 💡 Exploring **AI** and advancing my **MERN Stack** development skills
 - 🧠 Focused on **Full-Stack Development**, from crafting clean UI to scalable backend systems
 - 🔁 Believer in **Consistency, Discipline, and Continuous Learning**
@@ -30,11 +30,11 @@ Building ideas into practical digital experiences.
  
 <div align="left">
  
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SabinDangol5)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sabin-dangol-559a731b3/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sabindangol07@gmail.com)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/sabin.dangol.775)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sabin.dangol_)
-
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sabindangol07@gmail.com)
  
 </div>
  
@@ -129,16 +129,6 @@ Event Sphere is a web-based event ticket booking platform that allows users to e
 <br/><br/>
  
 <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SabinDangol5&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
- 
-</div>
- 
----
- 
-## 🏆 Achievements
- 
-<div align="center">
- 
-<img src="https://github-profile-trophy.vercel.app/?username=SabinDangol5&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
  
 </div>
  
