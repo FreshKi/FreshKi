@@ -18,7 +18,7 @@ Building ideas into practical digital experiences.
  
 ## 🧑‍💻 About Me
  
-- 🎓 Computer Science student passionate about building impactful web applications
+- 🎓 Computer Science student passionate about building impactful software solutions
 - 💡 Exploring **AI** and advancing my **MERN Stack** development skills
 - 🧠 Focused on **Full-Stack Development**, from crafting clean UI to scalable backend systems
 - 🔁 Believer in **Consistency, Discipline, and Continuous Learning**
