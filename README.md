@@ -13,8 +13,12 @@ Building ideas into practical digital experiences.
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github)](https://github.com/SabinDangol5)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sabin-dangol-559a731b3/)
+<a href="https://github.com/SabinDangol5">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/sabin-dangol-559a731b3/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
@@ -32,40 +36,65 @@ I'm a **BCA student and aspiring Full-Stack Developer** passionate about develop
 
 ---
 
+## 🌐 Connect With Me
+
+<div align="left">
+
+<a href="https://github.com/SabinDangol5">
+  <img src="https://skillicons.dev/icons?i=github" width="42" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/sabin-dangol-559a731b3/">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="42" />
+</a>
+&nbsp;
+<a href="https://facebook.com/sabin.dangol.775">
+  <img src="https://skillicons.dev/icons?i=facebook" width="42" />
+</a>
+&nbsp;
+<a href="https://instagram.com/sabin.dangol_">
+  <img src="https://skillicons.dev/icons?i=instagram" width="42" />
+</a>
+&nbsp;
+<a href="mailto:sabin.dangol07@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" width="42" />
+</a>
+
+</div>
+
+---
+
 ## ⚡ Tech Stack & Tools
 
-**Languages**
+### Languages
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=js,java,php,c" />
+</div>
 
-**Frontend Development**
+### Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</div>
 
-**Backend Development**
+### Backend Development
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php" />
+</div>
 
-**Databases**
+### Databases
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
+</div>
 
-**Tools & Platforms**
+### Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,apache" />
+</div>
 
 ---
 
@@ -74,23 +103,59 @@ I'm a **BCA student and aspiring Full-Stack Developer** passionate about develop
 ### 01. Gadget Sansar
 **Smart Electronic Device Recommendation System**
 
-A project focused on helping users discover suitable electronic devices through intelligent product recommendations and chatbot assistance.
+Gadget Sansar is an intelligent electronic device recommendation platform designed to help users discover suitable gadgets based on their budget, preferences, and technical requirements.
 
-`React` `Node.js` `Express.js` `PostgreSQL`
+**Key Features:**
+- Personalized electronic product recommendations.
+- Intelligent chatbot for product-related assistance.
+- Product comparison to help users make informed decisions.
+- Product discovery based on specifications and preferences.
+
+**Tech Stack:**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres" />
+</div>
+
+---
 
 ### 02. Event Sphere
 **Online Event Ticket Booking and Management System**
 
-A PHP-based web application for browsing events, booking tickets, processing payments, and generating QR-based tickets.
+Event Sphere is a web-based event ticket booking platform that allows users to explore available events, book tickets, and manage their bookings. It integrates Khalti payment processing and QR-based ticket generation for a convenient booking experience.
 
-`HTML` `CSS` `JavaScript` `PHP` `MySQL` `Khalti`
+**Key Features:**
+- User registration and authentication.
+- Event browsing and ticket booking.
+- Khalti payment gateway integration.
+- QR-based ticket generation and verification.
+- Admin event and booking management.
+
+**Tech Stack:**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,apache" />
+</div>
+
+---
 
 ### 03. SmartSikshya
 **Online Learning Platform**
 
-An online learning platform concept focused on course discovery, enrollment, learning progress, and digital education.
+SmartSikshya is an online learning platform concept designed to connect students with educational courses and learning resources. It focuses on providing a structured learning experience through course enrollment, progress tracking, and user dashboards.
 
-`Next.js` `Node.js` `Express.js` `MongoDB`
+**Key Features:**
+- Student and instructor accounts.
+- Course discovery and enrollment.
+- Online lesson management.
+- Learning progress tracking.
+- Payment integration and digital certificates.
+
+**Tech Stack:**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,mongodb" />
+</div>
 
 ---
 
@@ -114,33 +179,23 @@ An online learning platform concept focused on course discovery, enrollment, lea
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=SabinDangol5&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6)
+<img src="https://github-profile-trophy.vercel.app/?username=SabinDangol5&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
 
 </div>
 
 ---
 
-## 🌐 Let's Connect
+## 💭 Developer Philosophy
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sabin-dangol-559a731b3/)
-[![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook)](https://facebook.com/sabin.dangol.775)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/sabin.dangol_)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/sabindangol07)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sabindangol07@gmail.com)
-
-<br/>
-
-### 💭 Developer Philosophy
-
 *"Great software is built through curiosity, consistency, and continuous improvement."*
-
-<br/>
 
 **Thanks for visiting my profile!**
 
-![Profile Views](https://komarev.com/ghpvc/?username=SabinDangol5&label=Profile%20Views&color=4169E1&style=flat)
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=SabinDangol5&label=PROFILE%20VIEWS&color=4169E1&style=flat" />
 
 </div>
 
