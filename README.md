@@ -1,11 +1,11 @@
-
+ 
 <!-- 🌌 Sabin Dangol | GitHub Profile README -->
 
 <div align="center">
 
 # 👋 Hey, I'm Sabin Dangol
 
-### Software Developer | Focused on Innovation
+### Software Developer | Web Technologies & Innovation
 
 Building ideas into practical digital experiences.
 
@@ -13,18 +13,24 @@ Building ideas into practical digital experiences.
 
 <br/>
 
-
+<a href="https://github.com/SabinDangol5">
+  <img src="https://img.shields.io/badge/GitHub-SabinDangol5-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/sabin-dangol-559a731b3/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me 
-- 🎓 Computer Science student passionate about building impactful web applications  
-- 💡 Exploring **AI** and advancing my **MERN Stack** development skills  
-- 🧠 Focused on **Full-Stack Development** — from crafting clean UI to scalable backend systems  
-- 🔁 Believer in **Consistency, Discipline, and Continuous Learning**  
-- ⚙️ Currently working on MERN-based projects and improving coding patterns  
+## 🧑‍💻 About Me
+
+- 🎓 BCA student passionate about building impactful web applications.
+- 💡 Exploring **Artificial Intelligence** and advancing my **MERN Stack** development skills.
+- 🧠 Focused on **Full-Stack Development**, from crafting clean user interfaces to developing backend systems.
+- 🔁 Believer in **Consistency, Discipline, and Continuous Learning**.
+- ⚙️ Currently working on web-based projects and improving my software development skills.
 
 ---
 
@@ -33,23 +39,23 @@ Building ideas into practical digital experiences.
 <div align="left">
 
 <a href="https://github.com/SabinDangol5">
-  <img src="https://skillicons.dev/icons?i=github" width="42" />
+  <img src="https://skillicons.dev/icons?i=github" width="42" height="42" />
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/sabin-dangol-559a731b3/">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="42" />
+  <img src="https://skillicons.dev/icons?i=linkedin" width="42" height="42" />
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="https://facebook.com/sabin.dangol.775">
-  <img src="https://skillicons.dev/icons?i=facebook" width="42" />
+  <img src="https://img.shields.io/badge/Facebook-0866FF?style=flat&logo=facebook&logoColor=white" height="42" />
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="https://instagram.com/sabin.dangol_">
-  <img src="https://skillicons.dev/icons?i=instagram" width="42" />
+  <img src="https://skillicons.dev/icons?i=instagram" width="42" height="42" />
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="mailto:sabin.dangol07@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" width="42" />
+  <img src="https://skillicons.dev/icons?i=gmail" width="42" height="42" />
 </a>
 
 </div>
@@ -58,31 +64,31 @@ Building ideas into practical digital experiences.
 
 ## ⚡ Tech Stack & Tools
 
-### Languages
+### 💻 Programming Languages
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=js,java,php,c" />
 </div>
 
-### Frontend Development
+### 🎨 Frontend Development
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
 </div>
 
-### Backend Development
+### ⚙️ Backend Development
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </div>
 
-### Databases
+### 🗄️ Databases
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
 </div>
 
-### Tools & Platforms
+### 🛠️ Tools & Platforms
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,apache" />
@@ -93,15 +99,17 @@ Building ideas into practical digital experiences.
 ## 🚀 Featured Projects
 
 ### 01. Gadget Sansar
+
 **Smart Electronic Device Recommendation System**
 
-Gadget Sansar is an intelligent electronic device recommendation platform designed to help users discover suitable gadgets based on their budget, preferences, and technical requirements.
+Gadget Sansar is a smart electronic device recommendation platform designed to help users find suitable gadgets based on their budget, preferences, and technical requirements.
 
 **Key Features:**
-- Personalized electronic product recommendations.
-- Intelligent chatbot for product-related assistance.
-- Product comparison to help users make informed decisions.
-- Product discovery based on specifications and preferences.
+- 🔍 Product discovery based on specifications and preferences.
+- 🤖 Intelligent chatbot for product-related assistance.
+- 🎯 Personalized product recommendations.
+- ⚖️ Product comparison to support informed purchasing decisions.
+- 💰 Recommendations based on budget and requirements.
 
 **Tech Stack:**
 
@@ -112,16 +120,18 @@ Gadget Sansar is an intelligent electronic device recommendation platform design
 ---
 
 ### 02. Event Sphere
+
 **Online Event Ticket Booking and Management System**
 
-Event Sphere is a web-based event ticket booking platform that allows users to explore available events, book tickets, and manage their bookings. It integrates Khalti payment processing and QR-based ticket generation for a convenient booking experience.
+Event Sphere is a web-based event ticket booking platform that allows users to explore available events, book tickets, and manage their bookings. It integrates Khalti payment processing and QR-based ticket generation to provide a convenient ticket booking experience.
 
 **Key Features:**
-- User registration and authentication.
-- Event browsing and ticket booking.
-- Khalti payment gateway integration.
-- QR-based ticket generation and verification.
-- Admin event and booking management.
+- 🔐 User registration and authentication.
+- 🎫 Event browsing and ticket booking.
+- 💳 Khalti payment gateway integration.
+- 📱 QR-based ticket generation and verification.
+- ⚙️ Admin event and booking management.
+- 🗄️ Database-driven booking management with overbooking prevention.
 
 **Tech Stack:**
 
@@ -132,21 +142,23 @@ Event Sphere is a web-based event ticket booking platform that allows users to e
 ---
 
 ### 03. SmartSikshya
+
 **Online Learning Platform**
 
-SmartSikshya is an online learning platform concept designed to connect students with educational courses and learning resources. It focuses on providing a structured learning experience through course enrollment, progress tracking, and user dashboards.
+SmartSikshya is an online learning platform concept designed to connect students with educational courses and learning resources. It aims to provide a structured learning experience through course enrollment, lesson management, progress tracking, and personalized dashboards.
 
-**Key Features:**
-- Student and instructor accounts.
-- Course discovery and enrollment.
-- Online lesson management.
-- Learning progress tracking.
-- Payment integration and digital certificates.
+**Planned Features:**
+- 👨‍🎓 Student and instructor accounts.
+- 📚 Course discovery and enrollment.
+- 🎥 Online lesson management.
+- 📈 Learning progress tracking.
+- 💳 Payment integration.
+- 🏆 Digital certificate generation.
 
-**Tech Stack:**
+**Planned Tech Stack:**
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,mongodb" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,redux,nodejs,express,mongodb" />
 </div>
 
 ---
@@ -167,11 +179,21 @@ SmartSikshya is an online learning platform concept designed to connect students
 
 ---
 
-## 🏆 Achievements
+## 🏆 GitHub Achievements
 
 <div align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=SabinDangol5&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SabinDangol5/SabinDangol5/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
@@ -183,10 +205,9 @@ SmartSikshya is an online learning platform concept designed to connect students
 
 *"Great software is built through curiosity, consistency, and continuous improvement."*
 
-**Thanks for visiting my profile!**
+### Thanks for visiting my profile!
 
-<br/>
-
+**Keep Learning. Keep Building. Keep Growing.**
 
 </div>
 
